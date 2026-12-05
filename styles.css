@@ -1,0 +1,218 @@
+.vc-hc-content {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-bottom: 8px;
+}
+
+.vc-hc-summary {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 12px;
+    border-radius: 12px;
+    background: var(--background-secondary);
+}
+
+.vc-hc-score {
+    --hc-color: var(--text-muted);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 3px solid var(--hc-color);
+    color: var(--hc-color);
+    font-weight: 700;
+}
+
+.vc-hc-big {
+    width: 96px;
+    height: 96px;
+    border-width: 6px;
+}
+
+.vc-hc-big .vc-hc-score-number {
+    font-size: 30px;
+    line-height: 1;
+}
+
+.vc-hc-score-grade {
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.vc-hc-grade-A { --hc-color: #23a55a; }
+.vc-hc-grade-B { --hc-color: #7fc241; }
+.vc-hc-grade-C { --hc-color: #f0b232; }
+.vc-hc-grade-D { --hc-color: #f57731; }
+.vc-hc-grade-F { --hc-color: #da373c; }
+
+.vc-hc-counts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.vc-hc-count {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-normal);
+    background: var(--background-modifier-accent);
+}
+
+.vc-hc-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vc-hc-section-title {
+    color: var(--header-secondary);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.vc-hc-card {
+    --hc-sev: var(--text-muted);
+
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: var(--background-secondary);
+    border-left: 4px solid var(--hc-sev);
+}
+
+.vc-hc-critical { --hc-sev: #da373c; }
+.vc-hc-warning { --hc-sev: #f0b232; }
+.vc-hc-suggestion { --hc-sev: #5865f2; }
+.vc-hc-passed { --hc-sev: #23a55a; }
+
+.vc-hc-count.vc-hc-critical,
+.vc-hc-count.vc-hc-warning,
+.vc-hc-count.vc-hc-suggestion,
+.vc-hc-count.vc-hc-passed {
+    box-shadow: inset 0 0 0 2px var(--hc-sev);
+}
+
+.vc-hc-card-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-normal);
+    font-weight: 600;
+}
+
+.vc-hc-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    background: var(--hc-sev);
+}
+
+.vc-hc-detail,
+.vc-hc-fix {
+    color: var(--text-normal);
+    font-size: 14px;
+    margin: 0;
+}
+
+.vc-hc-fix {
+    color: var(--text-muted);
+}
+
+.vc-hc-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.vc-hc-item {
+    padding: 2px 8px;
+    border-radius: 10px;
+    background: var(--background-modifier-accent);
+    color: var(--text-normal);
+    font-size: 12px;
+}
+
+.vc-hc-toggle {
+    all: unset;
+    cursor: pointer;
+    color: var(--header-secondary);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.vc-hc-all-good {
+    color: var(--text-normal);
+    font-size: 16px;
+    text-align: center;
+}
+
+.vc-hc-note {
+    color: var(--text-muted);
+    font-size: 12px;
+    font-style: italic;
+}
+
+.vc-hc-row {
+    all: unset;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: var(--background-secondary);
+    cursor: pointer;
+}
+
+.vc-hc-row:hover {
+    background: var(--background-modifier-hover);
+}
+
+.vc-hc-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.vc-hc-acronym {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--background-modifier-accent);
+    color: var(--text-normal);
+    font-weight: 600;
+}
+
+.vc-hc-row-text {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+.vc-hc-row-name {
+    color: var(--text-normal);
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.vc-hc-row-sub {
+    color: var(--text-muted);
+    font-size: 12px;
+}
