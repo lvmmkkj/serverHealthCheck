@@ -69,4 +69,4 @@ Made with help from Claude Code. Licensed under [GPL-3.0](LICENSE).
 ---
 
 <!-- assinatura -->
-Feito por **lucas.vmm** (yngs_) · [yngs.dev](https://yngs.dev)
+Feito por **lucas.vmm** (yngs_) · [yngs.dev](https://yngs.dev) · [Yin Client](https://lvmmkkj.github.io/Yin-Client/) · [Poin](https://poin.yngs.dev)
