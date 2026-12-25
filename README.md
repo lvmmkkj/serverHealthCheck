@@ -69,4 +69,4 @@ Made with help from Claude Code. Licensed under [GPL-3.0](LICENSE).
 ---
 
 <!-- assinatura -->
-Feito por **Lucas Vinicius de Moura Medeiros** ([lvmmkkj](https://github.com/lvmmkkj) · yngs_ · yngskkj · yangss666 · lucas.vmm) · [yngs.dev](https://yngs.dev)
+Feito por **lucas.vmm** (yngs_) · [yngs.dev](https://yngs.dev)
