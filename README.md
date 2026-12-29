@@ -64,9 +64,9 @@ Plugins de terceiros exigem o Vencord compilado a partir do código-fonte ([guia
 
 Part of the Insights series by **lucas.vmm**, with [ServerInsights](https://github.com/lvmmkkj/serverInsights), [ServerHealthCheck](https://github.com/lvmmkkj/serverHealthCheck), [UserInsights](https://github.com/lvmmkkj/userInsights), [ChannelInsights](https://github.com/lvmmkkj/channelInsights) and [ServerTimeline](https://github.com/lvmmkkj/serverTimeline).
 
-Made with help from Claude Code. Licensed under [GPL-3.0](LICENSE).
+Made by **lucas.vmm**. Licensed under [GPL-3.0](LICENSE).
 
 ---
 
 <!-- assinatura -->
-Feito por **lucas.vmm** (yngs_) · [yngs.dev](https://yngs.dev) · [Yin Client](https://lvmmkkj.github.io/Yin-Client/) · [Poin](https://poin.yngs.dev)
+Feito por **lucas.vmm** (yngs_) · [yngs.dev](https://yngs.dev) · [Yin Client](https://yin.yngs.dev) · [Poin](https://poin.yngs.dev)
